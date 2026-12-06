@@ -15,6 +15,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: StefVuck/Github-Language-Stats@v1.2.0
         with:
-          github_token: ${{ secrets.STATS_TOKEN }}
-          visualization_types: "leaderboard"
-          output_path: "stats"
+         github_token: ${{ secrets.STATS_TOKEN }}
+         visualization_types: "leaderboard bar pie donut"
+         output_path: "language-stats"
+         exclude_repos: "test-repo,old-project"
+         include_forks: "true"
+         exclude_languages: "HTML,CSS,Markdown"
+         
+         dark_mode: "true"
+         use_loc: "true"
