@@ -20,7 +20,7 @@ jobs:
          output_path: "language-stats"
          exclude_repos: "test-repo,old-project"
          include_forks: "false"
-         exclude_languages: "HTML,CSS,Markdown,Makefile,Other,MAKEFILE,Less,Scss,Sql,SQL,Dockerfile"
+         exclude_languages: "HTML,CSS,Markdown,Makefile,Other,MAKEFILE,Less,Scss,Sql,SQL,Dockerfile,Jupyter Notebook"
          top_repos_count: "6"
          dark_mode: "true"
          use_loc: "true"
