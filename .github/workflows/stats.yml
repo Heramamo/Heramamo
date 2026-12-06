@@ -19,7 +19,7 @@ jobs:
          visualization_types: "leaderboard bar pie donut"
          output_path: "language-stats"
          exclude_repos: "test-repo,old-project"
-         include_forks: "true"
+         include_forks: "false"
          exclude_languages: "HTML,CSS,Markdown"
          
          dark_mode: "true"
