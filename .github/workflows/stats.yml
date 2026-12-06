@@ -20,7 +20,7 @@ jobs:
          output_path: "language-stats"
          exclude_repos: "test-repo,old-project"
          include_forks: "false"
-         exclude_languages: "HTML,CSS,Markdown"
+         exclude_languages: "HTML,CSS,Markdown,Makefile,Other,MAKEFILE"
          
          dark_mode: "true"
          use_loc: "true"
